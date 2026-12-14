@@ -16,13 +16,18 @@
 
 
 ## Projects
+### PennCloud – Distributed Cloud Platform
+
+**Tech Stack:** C++, Linux, Socket Programming, Multithreading
+
+Built a distributed cloud platform supporting webmail and file storage, backed by a partitioned and replicated key-value store. Developed a thread-safe storage engine with row-level locking, a custom binary KV protocol, and a multithreaded TCP server. Designed and implemented primary-based replication and log synchronization, integrating write-ahead logging and checkpointing to support fault tolerance and crash recovery.
 
 ### FedSignal – Federal Reserve Document Analysis Platform
 **Tech Stack:** Python, FastAPI, PostgreSQL, Docker Compose
 Built an asynchronous Federal Reserve document-processing platform using a PostgreSQL-backed job queue and background worker for PDF extraction, cleaning, chunking, and keyword occurrence detection. Exposed REST APIs for structured search and aggregated summaries, and containerized the API, database, and worker as separate Docker Compose services.
 
 ### Multi-Threaded HTTP Server
-**Tech Stack:** C++, jtreads, Socket Programming  
+**Tech Stack:** C++, Multithreading, Socket Programming  
 Built a multi-threaded HTTP server using a thread pool architecture to handle concurrent client connections over sockets. Implemented request parsing, connection lifecycle management, and synchronization mechanisms to ensure safe concurrency and avoid memory leaks.
 
 ### VibeFinder – Personalized Music Recommendation System
