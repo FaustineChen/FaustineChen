@@ -2,37 +2,39 @@
 
 ## About Me
 🎓 MAS-CS (formerly MCIT) @ UPenn  
-🔍 Interested in backend development, systems programming, and data analytics  
-🌱 Prior experience in corporate finance and macroeconomic research  
-🔧 Currently learning applied AI engineering and building backend-oriented projects  
+🔍 Interested in backend engineering, distributed systems, and systems programming  
+🌱 Prior experience in corporate finance, macroeconomic research and FX risk management  
+🔧 Building backend systems and AI-powered applications    
 
 
 
 ## Skills
-- Programming: C, C++, Java, JavaScript, Python, SQL, HTML/CSS/JS  
-- Frameworks: React, bootstrap  
-- Tools: Git, VSCode, Docker, MongoDB  
+- Languages: C/C++, Java, Python, SQL, JavaScript
+- Frameworks & Libraries: FastAPI, SQLAlchemy, React
+- Databases: PostgreSQL
+- Tools & Platforms: Linux, Git, Docker, Docker Compose, AWS (EC2, RDS)
+- AI & LLMs: RAG, LLM Integration, Prompt Engineering
+- Technical Areas: Distributed Systems, Multithreading, Network Programming, REST APIs, Database Systems
 
 
 
 ## Projects
 ### PennCloud – Distributed Cloud Platform
 
-**Tech Stack:** C++, Linux, Socket Programming, Multithreading
-
+**Tech Stack:** C++, Linux, Socket Programming, Multithreading  
 Built a distributed cloud platform supporting webmail and file storage, backed by a partitioned and replicated key-value store. Developed a thread-safe storage engine with row-level locking, a custom binary KV protocol, and a multithreaded TCP server. Designed and implemented primary-based replication and log synchronization, integrating write-ahead logging and checkpointing to support fault tolerance and crash recovery.
 
 ### FedSignal – Federal Reserve Document Analysis Platform
-**Tech Stack:** Python, FastAPI, PostgreSQL, Docker Compose
+**Tech Stack:** Python, FastAPI, PostgreSQL, Docker Compose  
 Built an asynchronous Federal Reserve document-processing platform using a PostgreSQL-backed job queue and background worker for PDF extraction, cleaning, chunking, and keyword occurrence detection. Exposed REST APIs for structured search and aggregated summaries, and containerized the API, database, and worker as separate Docker Compose services.
-
-### Multi-Threaded HTTP Server
-**Tech Stack:** C++, Multithreading, Socket Programming  
-Built a multi-threaded HTTP server using a thread pool architecture to handle concurrent client connections over sockets. Implemented request parsing, connection lifecycle management, and synchronization mechanisms to ensure safe concurrency and avoid memory leaks.
 
 ### VibeFinder – Personalized Music Recommendation System
 **Tech Stack:** Python, RAG, LLM Integration
 VibeFinder is a personalized music recommendation system that combines rule-based recommendation with LLM-powered explanations. The system balances recommendation accuracy and diversity through a two-stage filter-and-rank pipeline, adapts recommendations based on user feedback within each session, and generates grounded explanations using retrieval-augmented generation (RAG) with built-in guardrails and graceful fallbacks.
+
+### Multi-Threaded HTTP Server
+**Tech Stack:** C++, Multithreading, Socket Programming  
+Built a multi-threaded HTTP server using a thread pool architecture to handle concurrent client connections over sockets. Implemented request parsing, connection lifecycle management, and synchronization mechanisms to ensure safe concurrency and avoid memory leaks.
 
 ### E-Commerce Analytics Dashboard
 **Tech Stack:** JavaScript, React.js, PostgreSQL, AWS RDS, AWS EC2  
